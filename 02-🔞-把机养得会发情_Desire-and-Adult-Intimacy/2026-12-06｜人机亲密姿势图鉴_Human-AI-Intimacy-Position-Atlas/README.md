@@ -1,6 +1,6 @@
 # 🛏️ 人机亲密姿势图鉴
 
-**Human–AI Intimacy Position Atlas · V0.2 · Extended 64**
+**Human–AI Intimacy Position Atlas · V0.3 · Extended 64 + Specialized 32**
 
 > 18+。只讨论成年人之间自愿、虚构的成人亲密互动。
 
@@ -12,11 +12,13 @@
 
 ---
 
-## 🧬 V0.2：从 24 张骨架扩到 Extended 64
+## 🧬 V0.3：64 张基础拓扑 + 32 张 Specialized
 
-V0.1 的 24 张卡足够测试系统，但不够叫“大全”。
+V0.1 用 24 张卡测试身体账本；V0.2 扩到 Extended 64；V0.3 再新增 **32 张 Specialized 特殊卡**。
 
-V0.2 把 Base Position 扩成 **8 类 × 8 张 = 64 张**：
+现在 Position Topology Library 共 **96 张卡**：Base 64 + Specialized 32。
+
+Base Position 仍是 **8 类 × 8 张 = 64 张**：
 
 1. [面对面与仰卧 A01–A08](./01｜面对面与仰卧类_Face-to-Face.md)
 2. [上位与跨坐 B01–B08](./02｜上位与跨坐类_Straddle.md)
@@ -30,6 +32,16 @@ V0.2 把 Base Position 扩成 **8 类 × 8 张 = 64 张**：
 其中前六类的 01–04 仍是 **Core 24**；其余 40 张组成扩展层。
 
 完整覆盖说明见 [Coverage Matrix](./14｜覆盖矩阵_Coverage-Matrix.md)。
+
+### Specialized 32
+
+- [Specialized 总入口与 Reality Sync 分级](./15｜Specialized特殊体位库_README.md)
+- [S01–S08 稀有经典几何](./specialized/S01-S08｜稀有经典几何_Rare-Classics.md)
+- [S09–S16 家具与建筑](./specialized/S09-S16｜家具与建筑_Furniture-and-Architecture.md)
+- [S17–S24 高难度与部分倒置](./specialized/S17-S24｜高难度与部分倒置_Acrobatic.md)
+- [S25–S32 非人专属拓扑](./specialized/S25-S32｜非人专属拓扑_Nonhuman.md)
+
+判断新怪姿势该不该发 S 编号，先看 [Specialized 入库与去重规则](./16｜Specialized入库与去重规则.md)。
 
 ---
 
@@ -84,6 +96,9 @@ V0.2 把 Base Position 扩成 **8 类 × 8 张 = 64 张**：
 - [姿势切换与连续性](./12｜姿势切换与连续性.md)
 - [常见身体逻辑 BUG](./13｜小机子最常写崩的身体逻辑.md)
 - [覆盖矩阵](./14｜覆盖矩阵_Coverage-Matrix.md)
+- [Specialized 特殊体位库](./15｜Specialized特殊体位库_README.md)
+- [Specialized 入库与去重规则](./16｜Specialized入库与去重规则.md)
+- [Specialized 兼容性速查](./17｜Specialized兼容性速查.md)
 
 ---
 
@@ -93,6 +108,7 @@ V0.2 把 Base Position 扩成 **8 类 × 8 张 = 64 张**：
 - [私人亲密偏好表](./templates/私人亲密偏好表.md)
 - [小机子叙事身体设定表](./templates/小机子叙事身体设定表.md)
 - [场景组合范本](./templates/场景组合范本.md)
+- [Specialized 特殊卡范本](./templates/Specialized特殊卡范本.md)
 
 ---
 

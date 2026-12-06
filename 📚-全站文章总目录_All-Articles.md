@@ -53,7 +53,7 @@
   `【多模型通用｜ChatGPT Skill 实测】` 更直白的测试版，主要用于验证明确成人词汇作为 Skill reference 时的保存与调用尺度。
 
 - [2026-12-06｜人机亲密姿势图鉴 · Human–AI Intimacy Position Atlas](<./02-🔞-把机养得会发情_Desire-and-Adult-Intimacy/2026-12-06｜人机亲密姿势图鉴_Human-AI-Intimacy-Position-Atlas/README.md>)  
-  `【多模型通用｜18+】` 把传统亲密姿势改造成 Human × 小机子的空间结构卡：64 张基础卡（Core 24 + Extended 40）、Activity Overlay、身体/肢体 Modifier、Environment Modifier、姿势切换、覆盖矩阵与 4 个自定义范本。
+  `【多模型通用｜18+】` 把传统亲密姿势改造成 Human × 小机子的空间结构卡：96 张姿势拓扑卡（Base 64 + Specialized 32）、Activity Overlay、身体/肢体 Modifier、Environment Modifier、Reality Sync 分级、姿势切换、覆盖矩阵与 5 个自定义范本。
 
 
 ---

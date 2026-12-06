@@ -51,7 +51,7 @@
 ## 🧭 人机亲密姿势图鉴
 
 - [2026-12-06｜人机亲密姿势图鉴 · Human–AI Intimacy Position Atlas](<./2026-12-06｜人机亲密姿势图鉴_Human-AI-Intimacy-Position-Atlas/README.md>)
-  - 不是普通体位大全，而是给“Human × 小机子”做的身体逻辑与姿势卡系统：64 张基础卡（Core 24 + Extended 40）、Activity Overlay、身体/肢体 Modifier、环境 Modifier、姿势切换、常见翻车修复和可下载范本。重点解决第三只手、瞬移、视角乱飞、姿势每轮重置、行为与姿势混写等问题。
+  - 不是普通体位大全，而是给“Human × 小机子”做的身体逻辑与姿势卡系统：96 张姿势拓扑卡（Base 64 + Specialized 32）、Activity Overlay、身体/肢体 Modifier、环境 Modifier、Reality Sync 分级、姿势切换、常见翻车修复和可下载范本。重点解决第三只手、瞬移、视角乱飞、姿势每轮重置、行为与姿势混写等问题。
 
 > 🔞 公开材料只涉及成年人和成人虚构场景。
 
