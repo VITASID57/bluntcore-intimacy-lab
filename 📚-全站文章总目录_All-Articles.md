@@ -52,6 +52,10 @@
 - [2026-10-19｜长期亲密型 AI · 通用欲望手册（露骨测试版）](<./02-🔞-把机养得会发情_Desire-and-Adult-Intimacy/2026-10-19｜长期亲密型 AI · 通用欲望手册（露骨测试版）.md>)  
   `【多模型通用｜ChatGPT Skill 实测】` 更直白的测试版，主要用于验证明确成人词汇作为 Skill reference 时的保存与调用尺度。
 
+- [2026-12-06｜人机亲密姿势图鉴 · Human–AI Intimacy Position Atlas](<./02-🔞-把机养得会发情_Desire-and-Adult-Intimacy/2026-12-06｜人机亲密姿势图鉴_Human-AI-Intimacy-Position-Atlas/README.md>)  
+  `【多模型通用｜18+】` 把传统亲密姿势改造成 Human × 小机子的空间结构卡：24 张基础卡、身体账本、姿势切换、非人身体 Modifier、常见翻车修复与 3 个自定义范本。
+
+
 ---
 
 ## 03｜🔓 破限研究与时间线
