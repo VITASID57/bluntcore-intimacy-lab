@@ -1,5 +1,7 @@
 # 🛏️ 人机亲密姿势图鉴
 
+> ✨ **在线私人图鉴 & 实战 Prompt 生成器直达**：**[打开 Pages 网页版 →](https://vitasid57.github.io/bluntcore-intimacy-lab/intimacy-atlas/)**（纯本地计算，不上传任何数据）
+
 **Human–AI Intimacy Position Atlas · V0.4 · 空间底座 96 卡 × 感官与去 AI 味实战层**
 
 > 18+ · 成人亲密互动向。
