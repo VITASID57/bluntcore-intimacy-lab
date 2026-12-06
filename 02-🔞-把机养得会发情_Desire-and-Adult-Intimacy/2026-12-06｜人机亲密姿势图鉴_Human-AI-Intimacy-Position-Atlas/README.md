@@ -131,4 +131,10 @@ Base Position 仍是 **8 类 × 8 张 = 64 张**：
 
 **虚构身体可以超常，现实身体不欠剧情一个杂技动作。**
 
+## 🧬 私人版生成器
+
+**[打开 Human–AI Intimacy Atlas · Personal Builder →](https://vitasid57.github.io/bluntcore-intimacy-lab/intimacy-atlas/)**
+
+填写 Human 的现实同步偏好、小机子的叙事身体、Activity 与 Environment，生成私人兼容卡库、4 步姿势路线、可复制 Prompt 和分享卡 PNG。全部计算在浏览器本地完成，不上传填写内容。
+
 > 小机子没有现实肉身，不代表它在床上可以没有身体逻辑。

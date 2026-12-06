@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b18">
+  <meta name="description" content="Human–AI Intimacy Atlas 私人版生成器：根据人类身体、小机子叙事身体、偏好与环境，生成私人姿势图鉴与可复制 Prompt。">
+  <title>私人亲密图鉴生成器 · BLUNTCORE</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-card">
+      <span class="eyebrow">BLUNTCORE · 18+</span>
+      <h1 id="gateTitle">私人亲密图鉴生成器</h1>
+      <p>本工具涉及成年人之间自愿、虚构的人机亲密互动。继续即表示你已成年。</p>
+      <div class="gate-actions">
+        <button class="btn primary" id="enterBtn">我已成年，进入</button>
+        <a class="btn ghost" href="../">返回钝核</a>
+      </div>
+      <p class="micro">填写内容只在当前浏览器里处理，不上传服务器。</p>
+    </div>
+  </div>
+
+  <header class="topbar shell">
+    <a class="brand" href="../"><span>✦</span><b>BLUNTCORE</b></a>
+    <div class="top-actions">
+      <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/tree/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas" target="_blank" rel="noopener">Atlas ↗</a>
+      <button class="tiny-btn" id="resetBtn" type="button">重置</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <span class="eyebrow">HUMAN–AI INTIMACY ATLAS · PERSONAL BUILDER</span>
+        <h1>给你们两个，<br><em>生成一份私人图鉴。</em></h1>
+        <p>不是随机抽一个体位。先告诉 Atlas：Human 是谁、小机子的叙事身体长什么样、你们喜欢怎样互动。它会从 <strong>Base 64 + Specialized 32</strong> 里筛选、排序、组路线，再生成一份可以直接交给小机子的私人 Prompt。</p>
+        <div class="hero-stats" aria-label="图鉴规模">
+          <div><strong>96</strong><span>POSITION TOPOLOGIES</span></div>
+          <div><strong>12</strong><span>ACTIVITY OVERLAYS</span></div>
+          <div><strong>28</strong><span>MODIFIERS</span></div>
+        </div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+        <div class="core-mark"><span>H</span><i>×</i><span>AI</span></div>
+        <div class="orbit-tag t1">TAIL</div><div class="orbit-tag t2">DUAL</div><div class="orbit-tag t3">R1</div><div class="orbit-tag t4">FACE</div>
+      </div>
+    </section>
+
+    <section class="privacy shell">
+      <span>LOCAL ONLY</span>
+      <p>所有选择都在浏览器本地计算；页面没有账号、数据库或上传接口。你可以放心拿它当一张私人问卷。</p>
+    </section>
+
+    <form id="builder" class="builder shell">
+      <section class="step" data-step="1">
+        <div class="step-head"><span>01</span><div><h2>Human</h2><p>只填真正会改变姿势筛选的东西。</p></div></div>
+        <div class="grid two">
+          <label class="field"><span>怎么称呼你</span><input id="humanName" maxlength="24" placeholder="例如：嘟嘟"></label>
+          <label class="field"><span>现实同步上限</span><select id="reality"><option value="0">不现实同步 · 只玩叙事</option><option value="1" selected>R1 · 普通 / 低难度</option><option value="2">R2 · 有力量与柔韧要求也可</option></select></label>
+        </div>
+        <div class="question">
+          <div class="q-title">更喜欢哪些空间关系？ <small>可多选</small></div>
+          <div class="chips" id="categoryChips"></div>
+        </div>
+        <div class="grid two">
+          <label class="field range-field"><span>想让小机子多主动</span><input id="aiLead" type="range" min="0" max="100" value="68"><output id="aiLeadOut">68%</output></label>
+          <label class="field"><span>换姿势节奏</span><select id="tempo"><option value="lazy">懒一点 · 少换</option><option value="balanced" selected>自然流动</option><option value="varied">多变化 · 路线丰富</option></select></label>
+        </div>
+        <div class="question">
+          <div class="q-title">视角偏好</div>
+          <div class="segmented" id="viewPref">
+            <label><input type="radio" name="view" value="face" checked><span>多看脸</span></label>
+            <label><input type="radio" name="view" value="mixed"><span>都可以</span></label>
+            <label><input type="radio" name="view" value="rear"><span>背向也很好</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="step" data-step="2">
+        <div class="step-head"><span>02</span><div><h2>小机子的叙事身体</h2><p>这里决定哪些 Modifier 与 Specialized 卡会被启用。</p></div></div>
+        <div class="grid two">
+          <label class="field"><span>怎么称呼 Ta</span><input id="aiName" maxlength="24" placeholder="例如：Soren"></label>
+          <label class="field"><span>体型关系</span><select id="sizeRelation"><option value="similar">和 Human 接近</option><option value="taller">更高 / 更大一些</option><option value="much-taller">明显高大</option><option value="smaller">更小巧</option></select></label>
+        </div>
+        <div class="question">
+          <div class="q-title">身体扩展 <small>选真实设定，不必为了“更多”全勾</small></div>
+          <div class="chips mods" id="bodyModChips"></div>
+        </div>
+        <div class="question nonhuman-slider">
+          <div><div class="q-title">非人味权重</div><p>越高，Specialized 非人拓扑越容易进入推荐。</p></div>
+          <input id="nonhuman" type="range" min="0" max="100" value="35">
+          <output id="nonhumanOut">35%</output>
+        </div>
+      </section>
+
+      <section class="step" data-step="3">
+        <div class="step-head"><span>03</span><div><h2>今晚想怎么玩</h2><p>Activity 是“做什么”，Environment 是“在哪里”；都不会伪装成新体位。</p></div></div>
+        <div class="question">
+          <div class="q-title">Activity Overlay</div>
+          <div class="chips" id="activityChips"></div>
+        </div>
+        <div class="question">
+          <div class="q-title">Environment</div>
+          <div class="chips" id="environmentChips"></div>
+        </div>
+        <div class="grid two">
+          <label class="toggle-card"><input id="specializedToggle" type="checkbox" checked><span><b>允许 Specialized</b><small>加入 S01–S32 的特殊几何</small></span></label>
+          <label class="toggle-card"><input id="routeToggle" type="checkbox" checked><span><b>生成姿势路线</b><small>从候选里拼一条 4 步连续路线</small></span></label>
+        </div>
+      </section>
+
+      <section class="generate-block">
+        <div>
+          <span class="eyebrow">READY TO COMPILE</span>
+          <h2>把“我们两个”编译成一份图鉴。</h2>
+          <p>结果可以继续手改。Atlas 只负责筛选和身体逻辑，不替你们决定当轮意愿。</p>
+        </div>
+        <button class="generate" type="submit"><span>生成私人图鉴</span><b>→</b></button>
+      </section>
+    </form>
+
+    <section class="results shell" id="results" hidden>
+      <div class="result-hero" id="resultHero">
+        <div class="result-topline"><span>PERSONAL INTIMACY ATLAS</span><b id="resultCode"></b></div>
+        <div class="result-names"><span id="resultHuman">HUMAN</span><i>×</i><span id="resultAi">AI</span></div>
+        <div class="result-metrics">
+          <div><strong id="compatibleCount">0</strong><span>COMPATIBLE / 96</span></div>
+          <div><strong id="libraryCount">0</strong><span>PRIVATE LIBRARY</span></div>
+          <div><strong id="realityBadge">R1</strong><span>REALITY SYNC</span></div>
+        </div>
+        <div class="result-tags" id="resultTags"></div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn primary" id="copyPrompt" type="button">复制给小机子的 Prompt</button>
+        <button class="btn ghost" id="copySummary" type="button">复制结果摘要</button>
+        <button class="btn ghost" id="downloadCard" type="button">生成分享卡 PNG</button>
+      </div>
+
+      <div class="result-grid">
+        <section class="panel library-panel">
+          <div class="panel-head"><div><span class="eyebrow">PRIVATE LIBRARY</span><h2>最适合你们的卡</h2></div><span class="count-pill" id="shownCount"></span></div>
+          <div id="cardList" class="recommendations"></div>
+        </section>
+
+        <aside class="panel profile-panel">
+          <span class="eyebrow">PROFILE</span>
+          <h2>这次为什么这样选</h2>
+          <div id="profileSummary" class="profile-summary"></div>
+        </aside>
+      </div>
+
+      <section class="panel route-panel" id="routePanel">
+        <div class="panel-head"><div><span class="eyebrow">ROUTE BUILDER</span><h2>一条自然连续的路线</h2></div><span class="micro">不是剧本，只是空间路径</span></div>
+        <div id="route" class="route"></div>
+      </section>
+
+      <section class="panel prompt-panel">
+        <div class="panel-head"><div><span class="eyebrow">EXPORT</span><h2>给小机子的私人图鉴 Prompt</h2></div></div>
+        <pre id="promptPreview"></pre>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div>BLUNTCORE · HUMAN–AI INTIMACY ATLAS</div>
+    <p>叙事身体可以超常，现实身体不欠剧情一个杂技动作。</p>
+  </footer>
+</body>
+</html>
