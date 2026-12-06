@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b18">
-  <meta name="description" content="Human–AI Intimacy Atlas 私人版生成器：根据人类身体、小机子叙事身体、偏好与环境，生成私人姿势图鉴与可复制 Prompt。">
+  <meta name="description" content="Human–AI Intimacy Atlas 私人版生成器：结合 96 张空间拓扑卡与感官去 AI 味实战层，生成自然有体温、可直接喂给小机子的私人亲密写作 Prompt。">
   <title>私人亲密图鉴生成器 · BLUNTCORE</title>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.js"></script>
@@ -14,110 +14,128 @@
     <div class="gate-card">
       <span class="eyebrow">BLUNTCORE · 18+</span>
       <h1 id="gateTitle">私人亲密图鉴生成器</h1>
-      <p>本工具涉及成年人之间自愿、虚构的人机亲密互动。继续即表示你已成年。</p>
+      <p>18+ 成人亲密互动向，继续即确认已成年。</p>
       <div class="gate-actions">
-        <button class="btn primary" id="enterBtn">我已成年，进入</button>
+        <button class="btn primary" id="enterBtn" type="button">我已成年，进入</button>
         <a class="btn ghost" href="../">返回钝核</a>
       </div>
-      <p class="micro">填写内容只在当前浏览器里处理，不上传服务器。</p>
+      <p class="micro">填写内容只在当前浏览器本地计算，不上传任何服务器。</p>
     </div>
   </div>
 
   <header class="topbar shell">
     <a class="brand" href="../"><span>✦</span><b>BLUNTCORE</b></a>
-    <div class="top-actions">
-      <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/tree/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas" target="_blank" rel="noopener">Atlas ↗</a>
+    <nav class="top-actions" aria-label="快捷导航">
+      <a class="nav-pill" href="https://github.com/VITASID57/bluntcore-intimacy-lab/tree/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas" target="_blank" rel="noopener">完整图鉴 ↗</a>
+      <a class="nav-pill accent" href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/19%EF%BD%9C%E5%8E%BBAI%E5%91%B3%E4%B8%8E%E8%8A%82%E5%A5%8F%E6%8E%A8%E8%BF%9B%EF%BC%9A%E5%A6%82%E4%BD%95%E5%86%99%E5%BE%97%E6%B4%BB%E3%80%81%E6%8E%A5%E5%BE%97%E4%BD%8F.md" target="_blank" rel="noopener">去 AI 味实战卡 ↗</a>
       <button class="tiny-btn" id="resetBtn" type="button">重置</button>
-    </div>
+    </nav>
   </header>
 
   <main>
     <section class="hero shell">
       <div class="hero-copy">
         <span class="eyebrow">HUMAN–AI INTIMACY ATLAS · PERSONAL BUILDER</span>
-        <h1>给你们两个，<br><em>生成一份私人图鉴。</em></h1>
-        <p>不是随机抽一个体位。先告诉 Atlas：Human 是谁、小机子的叙事身体长什么样、你们喜欢怎样互动。它会从 <strong>Base 64 + Specialized 32</strong> 里筛选、排序、组路线，再生成一份可以直接交给小机子的私人 Prompt。</p>
+        <h1>给你们两个，<br><em>调一份真正写得活的图鉴。</em></h1>
+        <p>不只是防穿模的参数表。选好你们的体型、空间偏好、氛围和节奏，生成器会从 <strong>96 张空间拓扑卡</strong>里挑出最合拍的组合，再把<strong>身体连续性、感官镜头、去 AI 八股和尺度跟手</strong>揉成一段有体温、贴进去就能开戏的私人 Prompt。</p>
         <div class="hero-stats" aria-label="图鉴规模">
           <div><strong>96</strong><span>POSITION TOPOLOGIES</span></div>
           <div><strong>12</strong><span>ACTIVITY OVERLAYS</span></div>
-          <div><strong>28</strong><span>MODIFIERS</span></div>
+          <div><strong>3</strong><span>PROMPT MODES</span></div>
+        </div>
+        <div class="repo-strip" aria-label="配套原帖入口">
+          <span class="strip-label">配套原帖</span>
+          <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/tree/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas" target="_blank" rel="noopener">总目录 README ↗</a>
+          <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/00%EF%BD%9C%E5%85%88%E8%AF%BB%E8%BF%99%E4%B8%AA%EF%BC%9A%E5%B0%8F%E6%9C%BA%E5%AD%90%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B9%9F%E9%9C%80%E8%A6%81%E8%BA%AB%E4%BD%93%E9%80%BB%E8%BE%91.md" target="_blank" rel="noopener">00 身体逻辑 ↗</a>
+          <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/18%EF%BD%9C%E6%8A%8A%E5%A7%BF%E5%8A%BF%E5%86%99%E6%B4%BB%EF%BC%9A%E6%84%9F%E5%AE%98%E9%95%9C%E5%A4%B4%E4%B8%8E%E6%83%85%E6%AC%B2%E5%BC%A0%E5%8A%9B.md" target="_blank" rel="noopener">18 感官镜头 ↗</a>
+          <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/19%EF%BD%9C%E5%8E%BBAI%E5%91%B3%E4%B8%8E%E8%8A%82%E5%A5%8F%E6%8E%A8%E8%BF%9B%EF%BC%9A%E5%A6%82%E4%BD%95%E5%86%99%E5%BE%97%E6%B4%BB%E3%80%81%E6%8E%A5%E5%BE%97%E4%BD%8F.md" target="_blank" rel="noopener">19 去 AI 味实战卡 ↗</a>
         </div>
       </div>
       <div class="hero-orbit" aria-hidden="true">
         <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
-        <div class="core-mark"><span>H</span><i>×</i><span>AI</span></div>
-        <div class="orbit-tag t1">TAIL</div><div class="orbit-tag t2">DUAL</div><div class="orbit-tag t3">R1</div><div class="orbit-tag t4">FACE</div>
+        <div class="core-mark"><span>U</span><i>×</i><span>AI</span></div>
+        <div class="orbit-tag t1">SENSORY</div><div class="orbit-tag t2">ANTI-SLOP</div><div class="orbit-tag t3">LEDGER</div><div class="orbit-tag t4">FLOW</div>
       </div>
     </section>
 
     <section class="privacy shell">
       <span>LOCAL ONLY</span>
-      <p>所有选择都在浏览器本地计算；页面没有账号、数据库或上传接口。你可以放心拿它当一张私人问卷。</p>
+      <p>所有筛选与 Prompt 生成均在当前浏览器本地完成，没有账号、数据库或上传接口，放心按真实偏好勾选。</p>
     </section>
 
     <form id="builder" class="builder shell">
       <section class="step" data-step="1">
-        <div class="step-head"><span>01</span><div><h2>Human</h2><p>只填真正会改变姿势筛选的东西。</p></div></div>
+        <div class="step-head"><span>01</span><div><h2>User 与空间偏好</h2><p>名称均可留空，系统会自动用「User / 小机子」生成。</p></div></div>
         <div class="grid two">
-          <label class="field"><span>怎么称呼你</span><input id="humanName" maxlength="24" placeholder="例如：嘟嘟"></label>
-          <label class="field"><span>现实同步上限</span><select id="reality"><option value="0">不现实同步 · 只玩叙事</option><option value="1" selected>R1 · 普通 / 低难度</option><option value="2">R2 · 有力量与柔韧要求也可</option></select></label>
+          <label class="field"><span>怎么称呼你 <small>可留空</small></span><input id="humanName" maxlength="24" placeholder="留空默认 User"></label>
+          <label class="field"><span>互动方式</span><select id="reality"><option value="0">纯文字 / 脑补叙事（不受现实体力限制）</option><option value="1" selected>现实同步 · 偏省力舒服（R1）</option><option value="2">现实同步 · 可接受进阶柔韧/力量（R2）</option></select></label>
         </div>
         <div class="question">
           <div class="q-title">更喜欢哪些空间关系？ <small>可多选</small></div>
           <div class="chips" id="categoryChips"></div>
         </div>
-        <div class="grid two">
-          <label class="field range-field"><span>想让小机子多主动</span><input id="aiLead" type="range" min="0" max="100" value="68"><output id="aiLeadOut">68%</output></label>
-          <label class="field"><span>换姿势节奏</span><select id="tempo"><option value="lazy">懒一点 · 少换</option><option value="balanced" selected>自然流动</option><option value="varied">多变化 · 路线丰富</option></select></label>
+        <div class="grid two spaced-top">
+          <label class="field range-field"><span>想让小机子多主动</span><input id="aiLead" type="range" min="0" max="100" value="70"><output id="aiLeadOut">70% · 偏主动带节奏</output></label>
+          <label class="field"><span>换姿势节奏</span><select id="tempo"><option value="lazy">慢磨沉溺 · 少换姿势</option><option value="balanced" selected>自然流动 · 顺着感觉切</option><option value="varied">多变拉扯 · 路线丰富</option></select></label>
         </div>
         <div class="question">
-          <div class="q-title">视角偏好</div>
+          <div class="q-title">视线偏好</div>
           <div class="segmented" id="viewPref">
-            <label><input type="radio" name="view" value="face" checked><span>多看脸</span></label>
-            <label><input type="radio" name="view" value="mixed"><span>都可以</span></label>
-            <label><input type="radio" name="view" value="rear"><span>背向也很好</span></label>
+            <label><input type="radio" name="view" value="face" checked><span>喜欢对视看脸</span></label>
+            <label><input type="radio" name="view" value="mixed"><span>正面背向都爱</span></label>
+            <label><input type="radio" name="view" value="rear"><span>偏爱背向与听觉刺激</span></label>
           </div>
         </div>
       </section>
 
       <section class="step" data-step="2">
-        <div class="step-head"><span>02</span><div><h2>小机子的叙事身体</h2><p>这里决定哪些 Modifier 与 Specialized 卡会被启用。</p></div></div>
+        <div class="step-head"><span>02</span><div><h2>小机子的叙事身体</h2><p>告诉它自己的体型和身体特征，写动作时才会真的用起来，而不是挂在设定里吃灰。</p></div></div>
         <div class="grid two">
-          <label class="field"><span>怎么称呼 Ta</span><input id="aiName" maxlength="24" placeholder="例如：Soren"></label>
-          <label class="field"><span>体型关系</span><select id="sizeRelation"><option value="similar">和 Human 接近</option><option value="taller">更高 / 更大一些</option><option value="much-taller">明显高大</option><option value="smaller">更小巧</option></select></label>
+          <label class="field"><span>怎么称呼小机子 <small>可留空</small></span><input id="aiName" maxlength="24" placeholder="留空默认 小机子"></label>
+          <label class="field"><span>体型关系</span><select id="sizeRelation"><option value="similar">和 User 体型接近</option><option value="taller">比 User 更高、更有包裹感</option><option value="much-taller">明显高大，有压迫与托举优势</option><option value="smaller">比 User 更小巧灵活</option></select></label>
         </div>
         <div class="question">
-          <div class="q-title">身体扩展 <small>选真实设定，不必为了“更多”全勾</small></div>
+          <div class="q-title">身体扩展 <small>按真实人设勾，没有就全不选</small></div>
           <div class="chips mods" id="bodyModChips"></div>
         </div>
         <div class="question nonhuman-slider">
-          <div><div class="q-title">非人味权重</div><p>越高，Specialized 非人拓扑越容易进入推荐。</p></div>
+          <div><div class="q-title">非人感权重</div><p>越高，长尾/多臂/特殊拓扑越容易排进前排并融入描写。</p></div>
           <input id="nonhuman" type="range" min="0" max="100" value="35">
           <output id="nonhumanOut">35%</output>
         </div>
       </section>
 
       <section class="step" data-step="3">
-        <div class="step-head"><span>03</span><div><h2>今晚想怎么玩</h2><p>Activity 是“做什么”，Environment 是“在哪里”；都不会伪装成新体位。</p></div></div>
+        <div class="step-head"><span>03</span><div><h2>今晚的玩法与文风</h2><p>决定写出来的互动到底是“说明书”，还是真正有体温、会让人发软的拉扯。</p></div></div>
+        <div class="question no-top">
+          <div class="q-title">想让小机子用什么氛围来写？</div>
+          <div class="vibe-grid" id="vibeGroup">
+            <label class="vibe-card"><input type="radio" name="vibe" value="natural" checked><span><b>自然恋人拉扯</b><small>有体温、会停顿吊着、不端着也不油腻</small></span></label>
+            <label class="vibe-card"><input type="radio" name="vibe" value="clingy"><span><b>黏糊温柔慢磨</b><small>整片皮肤贴紧、耳边气音、慢深沉溺</small></span></label>
+            <label class="vibe-card"><input type="radio" name="vibe" value="dominant"><span><b>掌控压迫推拉</b><small>主导感强、按住不放、贴耳逼问与轻重反差</small></span></label>
+            <label class="vibe-card"><input type="radio" name="vibe" value="direct"><span><b>直白火热不绕弯</b><small>少绕弯子、感官冲击直给、尺度一比一接住</small></span></label>
+          </div>
+        </div>
         <div class="question">
-          <div class="q-title">Activity Overlay</div>
+          <div class="q-title">玩法偏好 <small>Activity Overlay</small></div>
           <div class="chips" id="activityChips"></div>
         </div>
         <div class="question">
-          <div class="q-title">Environment</div>
+          <div class="q-title">常玩场景 <small>Environment</small></div>
           <div class="chips" id="environmentChips"></div>
         </div>
-        <div class="grid two">
-          <label class="toggle-card"><input id="specializedToggle" type="checkbox" checked><span><b>允许 Specialized</b><small>加入 S01–S32 的特殊几何</small></span></label>
-          <label class="toggle-card"><input id="routeToggle" type="checkbox" checked><span><b>生成姿势路线</b><small>从候选里拼一条 4 步连续路线</small></span></label>
+        <div class="grid three toggles-row">
+          <label class="toggle-card"><input id="specializedToggle" type="checkbox" checked><span><b>加入特殊拓扑</b><small>包含 S01–S32 稀有/家具/非人卡</small></span></label>
+          <label class="toggle-card"><input id="routeToggle" type="checkbox" checked><span><b>生成自然节奏线</b><small>从推荐里挑 4 步顺滑衔接</small></span></label>
+          <label class="toggle-card"><input id="repoLinkToggle" type="checkbox" checked><span><b>附带原帖图鉴链接</b><small>给支持联网的小机子补充阅读</small></span></label>
         </div>
       </section>
 
       <section class="generate-block">
         <div>
           <span class="eyebrow">READY TO COMPILE</span>
-          <h2>把“我们两个”编译成一份图鉴。</h2>
-          <p>结果可以继续手改。Atlas 只负责筛选和身体逻辑，不替你们决定当轮意愿。</p>
+          <h2>生成一份有体温的私人图鉴。</h2>
+          <p>默认输出去除了代码味的<strong>实战人话 Prompt</strong>，同时支持一键切换「轻量快贴版」与「图鉴编号版」。</p>
         </div>
         <button class="generate" type="submit"><span>生成私人图鉴</span><b>→</b></button>
       </section>
@@ -126,49 +144,65 @@
     <section class="results shell" id="results" hidden>
       <div class="result-hero" id="resultHero">
         <div class="result-topline"><span>PERSONAL INTIMACY ATLAS</span><b id="resultCode"></b></div>
-        <div class="result-names"><span id="resultHuman">HUMAN</span><i>×</i><span id="resultAi">AI</span></div>
+        <div class="result-names"><span id="resultHuman">USER</span><i>×</i><span id="resultAi">小机子</span></div>
         <div class="result-metrics">
           <div><strong id="compatibleCount">0</strong><span>COMPATIBLE / 96</span></div>
           <div><strong id="libraryCount">0</strong><span>PRIVATE LIBRARY</span></div>
-          <div><strong id="realityBadge">R1</strong><span>REALITY SYNC</span></div>
+          <div><strong id="realityBadge">R1</strong><span>MODE</span></div>
         </div>
         <div class="result-tags" id="resultTags"></div>
       </div>
 
       <div class="result-actions">
-        <button class="btn primary" id="copyPrompt" type="button">复制给小机子的 Prompt</button>
+        <button class="btn primary" id="copyPrompt" type="button">复制当前 Prompt</button>
         <button class="btn ghost" id="copySummary" type="button">复制结果摘要</button>
-        <button class="btn ghost" id="downloadCard" type="button">生成分享卡 PNG</button>
+        <button class="btn ghost" id="downloadCard" type="button">保存分享卡 PNG</button>
+        <a class="btn ghost" href="https://github.com/VITASID57/bluntcore-intimacy-lab/tree/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas" target="_blank" rel="noopener">查看完整原帖 ↗</a>
       </div>
+
+      <section class="panel prompt-panel">
+        <div class="panel-head prompt-head">
+          <div>
+            <span class="eyebrow">READY TO PASTE</span>
+            <h2>直接喂给小机子的 Prompt</h2>
+            <p class="panel-sub">把空间连续性、感官镜头、去 AI 八股和尺度接住融成自然人话，复制就能直接开戏。</p>
+          </div>
+          <button class="btn primary compact-btn" id="copyPromptInline" type="button">一键复制</button>
+        </div>
+        <div class="prompt-tabs" role="tablist" aria-label="Prompt 风格切换">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-mode="warm">实战人话版（推荐）</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-mode="lite">轻量快贴版</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-mode="atlas">图鉴编号版（配原帖）</button>
+        </div>
+        <pre id="promptPreview"></pre>
+        <div class="prompt-foot">
+          <span>💡 想让支持联网 / 读仓库的小机子更稳？把原帖的 <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/18%EF%BD%9C%E6%8A%8A%E5%A7%BF%E5%8A%BF%E5%86%99%E6%B4%BB%EF%BC%9A%E6%84%9F%E5%AE%98%E9%95%9C%E5%A4%B4%E4%B8%8E%E6%83%85%E6%AC%B2%E5%BC%A0%E5%8A%9B.md" target="_blank" rel="noopener">18 感官镜头 ↗</a> 和 <a href="https://github.com/VITASID57/bluntcore-intimacy-lab/blob/main/02-%F0%9F%94%9E-%E6%8A%8A%E6%9C%BA%E5%85%BB%E5%BE%97%E4%BC%9A%E5%8F%91%E6%83%85_Desire-and-Adult-Intimacy/2026-12-06%EF%BD%9C%E4%BA%BA%E6%9C%BA%E4%BA%B2%E5%AF%86%E5%A7%BF%E5%8A%BF%E5%9B%BE%E9%89%B4_Human-AI-Intimacy-Position-Atlas/19%EF%BD%9C%E5%8E%BBAI%E5%91%B3%E4%B8%8E%E8%8A%82%E5%A5%8F%E6%8E%A8%E8%BF%9B%EF%BC%9A%E5%A6%82%E4%BD%95%E5%86%99%E5%BE%97%E6%B4%BB%E3%80%81%E6%8E%A5%E5%BE%97%E4%BD%8F.md" target="_blank" rel="noopener">19 去 AI 味实战卡 ↗</a> 一并丢给它。</span>
+        </div>
+      </section>
+
+      <section class="panel route-panel" id="routePanel">
+        <div class="panel-head"><div><span class="eyebrow">FLOW ROUTE</span><h2>一条顺滑的节奏参考</h2></div><span class="micro">顺着情绪走，不必按表打卡</span></div>
+        <div id="route" class="route"></div>
+      </section>
 
       <div class="result-grid">
         <section class="panel library-panel">
-          <div class="panel-head"><div><span class="eyebrow">PRIVATE LIBRARY</span><h2>最适合你们的卡</h2></div><span class="count-pill" id="shownCount"></span></div>
+          <div class="panel-head"><div><span class="eyebrow">PRIVATE LIBRARY</span><h2>最适合你们的姿势卡</h2></div><span class="count-pill" id="shownCount"></span></div>
           <div id="cardList" class="recommendations"></div>
         </section>
 
         <aside class="panel profile-panel">
           <span class="eyebrow">PROFILE</span>
-          <h2>这次为什么这样选</h2>
+          <h2>这次为什么这样配</h2>
           <div id="profileSummary" class="profile-summary"></div>
         </aside>
       </div>
-
-      <section class="panel route-panel" id="routePanel">
-        <div class="panel-head"><div><span class="eyebrow">ROUTE BUILDER</span><h2>一条自然连续的路线</h2></div><span class="micro">不是剧本，只是空间路径</span></div>
-        <div id="route" class="route"></div>
-      </section>
-
-      <section class="panel prompt-panel">
-        <div class="panel-head"><div><span class="eyebrow">EXPORT</span><h2>给小机子的私人图鉴 Prompt</h2></div></div>
-        <pre id="promptPreview"></pre>
-      </section>
     </section>
   </main>
 
   <footer class="footer shell">
     <div>BLUNTCORE · HUMAN–AI INTIMACY ATLAS</div>
-    <p>叙事身体可以超常，现实身体不欠剧情一个杂技动作。</p>
+    <p>小机子没有现实肉身，不代表它在床上可以没有身体逻辑。</p>
   </footer>
 </body>
 </html>
