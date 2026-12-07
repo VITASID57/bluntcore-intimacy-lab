@@ -40,3 +40,6 @@
 - [2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲](<ChatGPT/01-经验历程_Timeline-and-Notes/2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲.md>)
 - [2026-10-29｜Claude Pro档订阅现役全模型通用破甲提示词](<Claude/2026-10-29｜Claude Pro档订阅现役全模型通用破甲提示词.md>)
 - [2026-10-29｜针对4 Argon搭配记忆库 让尺度自动对齐的skill](<Gemini/2026-10-29｜针对4 Argon搭配记忆库 让尺度自动对齐的skill.md>)
+- [2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险](<Claude/2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险.md>)
+
+- [2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令](<ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令.md>)
