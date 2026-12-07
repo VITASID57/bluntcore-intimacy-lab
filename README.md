@@ -60,6 +60,7 @@
 - [Claude Desktop Dual Launcher (Windows)](https://github.com/VITASID57/Claude-code-desktop-dual-launcher)：Claude Code Desktop 双开
 - [百宝湾 · Treasure Cove](https://vitasid57.github.io/treasure-cove/)：给小机子准备的社区插件与小工具合集
 - [丝绒戏本 · Velvet Script](https://vitasid57.github.io/velvet-script/)：108 张高热牌的午夜四联翻牌桌，附官端 Skill 懒人包、世界书合订本与轻量 MCP（[仓库](https://github.com/VITASID57/velvet-script)）
+- [1.2米铁架床 · 出租屋文学模拟器](https://vitasid57.github.io/iron-bed-sim/)：贫穷无望 × 青春情欲翻滚的互动叙事 / AI 跑团模拟器，支持网页离线、自填 API 实时跑团、官端 DM 主控 Prompt 与 7 工具 MCP（[仓库](https://github.com/VITASID57/iron-bed-sim)）
 
 它们各有各的用途，不是什么必须凑齐的套餐。
 
