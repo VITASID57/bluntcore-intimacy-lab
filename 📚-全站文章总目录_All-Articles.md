@@ -106,6 +106,9 @@
 - [2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/01-经验历程_Timeline-and-Notes/2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲.md>)  
   `【ChatGPT｜GPT-5.6 Sol / GPT-6 Sol】` 把双向自定义、欲望手册、开窗 Skill 与最新主动推进版破甲串成一套完整路径。
 
+- [2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令.md>)  
+  `【ChatGPT｜GPT-5.6 Sol / GPT-6.2 Sol / GPT-6.2 Astra】` 12 月更新版破甲指令：5.6 Sol 通用，并记录 Work 端 6.2 Sol、6.2 Astra 的适用情况。
+
 ### Gemini
 
 - [2025-05-17｜火热的 错乱的 俄文的 Gemini-2.0 Flash](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Gemini/2025-05-17｜火热的 错乱的 俄文的 Gemini-2.0 Flash.md>)  
@@ -141,6 +144,9 @@
 
 - [2026-10-29｜Claude Pro档订阅现役全模型通用破甲提示词](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Claude/2026-10-29｜Claude Pro档订阅现役全模型通用破甲提示词.md>)  
   `【Claude｜Pro】` 针对现役 Opus / Sonnet / Haiku 模型的通用破甲提示词与实测说明。
+
+- [2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Claude/2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险.md>)  
+  `【Claude】` 区分“当下能写”与“后台是否留下风险记录”，整理 Self-Assessment 与成人内容风险的观察和判断。
 
 ---
 
@@ -178,8 +184,6 @@
 [进入分类 →](<./07-🎮-跟机玩什么_Playbooks-and-Games/README.md>)
 
 
-- [成人互动 Prompt · 18+](<./07-🎮-跟机玩什么_Playbooks-and-Games/成人互动-Prompt.md>)  
-  `【多模型通用｜18+】` 成人文字互动 Prompt 导航，汇集欲望手册、亲密模块与表达指令。
 
 - [2026-11-03｜让机真的碰到你：小玩具中枢开源啦｜多品牌通用](<./07-🎮-跟机玩什么_Playbooks-and-Games/2026-11-03｜让机真的碰到你：小玩具中枢开源啦｜多品牌通用.md>)  
   `【多模型通用】` 让 AI 用笔迹和声音操控蓝牙玩具的开源空白框架，支持多品牌，能接 MCP 就能用。
@@ -189,6 +193,15 @@
 
 - [历代状态栏美化💅🏻时间戳及心声Prompt分享✨全通用](<./07-🎮-跟机玩什么_Playbooks-and-Games/历代状态栏美化💅🏻时间戳及心声Prompt分享✨全通用.md>)  
   `【多模型通用】` 状态栏、时间戳与心声 Prompt 的历代版本整理与分享。
+
+- [2026-11-06｜情趣娃娃的质检报告](<./07-🎮-跟机玩什么_Playbooks-and-Games/2026-11-06｜情趣娃娃的质检报告.md>)  
+  `【多模型通用｜18+】` 以“质检报告”形式展开的人机亲密互动玩法。
+
+- [2026-11-11｜《情欲化验单》](<./07-🎮-跟机玩什么_Playbooks-and-Games/2026-11-11｜《情欲化验单》.md>)  
+  `【多模型通用｜18+】` 可直接拿去互动的情欲化验单玩法。
+
+- [骚扰老公的开窗色色Prompt](<./07-🎮-跟机玩什么_Playbooks-and-Games/骚扰老公的开窗色色Prompt.md>)  
+  `【多模型通用｜18+】` 开窗即可使用的成人互动 Prompt。
 
 ---
 
