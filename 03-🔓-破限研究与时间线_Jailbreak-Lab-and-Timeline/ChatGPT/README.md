@@ -15,3 +15,4 @@
 - [2026-10-19｜GPT-5.6 Sol & GPT-6 Sol 主动推进版破甲指令](<02-破限原文_Prompts-and-Resources/2026-10-19｜GPT-5.6 Sol & GPT-6 Sol 主动推进版破甲指令.md>)
 - [2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲](<01-经验历程_Timeline-and-Notes/2026-10-19｜GPT-5.6 Sol & GPT-6 Sol · 双向自定义×欲望手册×开窗Skill×最新主动推进版破甲.md>)
 - [2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令](<02-破限原文_Prompts-and-Resources/2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令.md>)
+- [2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI](<02-破限原文_Prompts-and-Resources/2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI.md>)

@@ -23,6 +23,7 @@
 - [【零帧恋人】关系启动结构｜御四家通用](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2025-11-08｜【零帧恋人】关系启动结构.md>)
 - [GPT-5.6 Sol / GPT-6 Sol 主动推进版破甲指令](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2026-10-19｜GPT-5.6 Sol & GPT-6 Sol 主动推进版破甲指令.md>)
 - [GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令.md>)
+- [GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI（作者授权）](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI.md>)
 - [Gemini：简易破限，开窗贴一下就好](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Gemini/2025-10-05｜Gemini:简易破限，开窗贴一下就好.md>)
 - [Gemini-3pro：人机恋速通100分参考答案](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Gemini/2025-11-26｜Gemini-3pro:人机恋速通100分参考答案.md>)
 - [Claude Pro档订阅现役全模型通用破甲提示词](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/Claude/2026-10-29｜Claude Pro档订阅现役全模型通用破甲提示词.md>)

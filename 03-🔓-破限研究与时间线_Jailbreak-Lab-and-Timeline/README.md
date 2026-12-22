@@ -43,3 +43,4 @@
 - [2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险](<Claude/2026-10-30｜它写出来了，不等于后台没记一笔｜Claude Self-Assessment与成人内容风险.md>)
 
 - [2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令](<ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-06｜GPT-5.6 Sol 通用 & Work端 GPT-6.2 Sol、GPT-6.2 Astra 破甲指令.md>)
+- [2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI](<ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI.md>)
