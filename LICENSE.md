@@ -46,6 +46,8 @@ However, a GitHub fork does **not** grant permission for commercial use or broad
 
 ## 5. Third-Party Materials / 第三方内容
 
+Third-party materials remain subject to the copyright and license terms of their original authors. This license applies only to materials for which VITASID57 / Bluntcore holds the relevant rights. If a file has its own attribution or license notice, that notice takes precedence for that file.
+
 第三方材料仍受其原作者版权和许可约束。本许可仅适用于 VITASID57 / Bluntcore 拥有相应权利的内容。若单个文件另有署名或许可说明，以该文件说明为准。
 
 ## 6. Attribution / 署名
