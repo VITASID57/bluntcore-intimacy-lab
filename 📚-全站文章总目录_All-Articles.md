@@ -110,7 +110,7 @@
   `【ChatGPT｜GPT-5.6 Sol / GPT-6.2 Sol / GPT-6.2 Astra】` 12 月更新版破甲指令：5.6 Sol 通用，并记录 Work 端 6.2 Sol、6.2 Astra 的适用情况。
 
 - [2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI](<./03-🔓-破限研究与时间线_Jailbreak-Lab-and-Timeline/ChatGPT/02-破限原文_Prompts-and-Resources/2026-12-13｜GPT-6.3 Astra · Spiritual Spell 的 Wombo 与 ENI.md>)  
-  `【ChatGPT｜GPT-6.3 Astra】` 经 Spiritual Spell 本人授权，收录他在 Reddit 分享的两份英文原文，附 Work 与 API 用法，以及嘟嘟在官端试用 V9 的情况。
+  `【ChatGPT｜GPT-6.3 Astra】` 经 Spiritual Spell 本人授权，收录他在 Reddit 分享的两份英文原文，附 Codex 本地项目、命令行、App Server 和 API 用法，以及嘟嘟在官端试用 V9 的情况。
 
 ### Gemini
 
