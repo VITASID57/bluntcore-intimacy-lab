@@ -148,6 +148,12 @@
           "description": "贫穷无望 × 青春情欲翻滚的互动叙事 / AI 跑团模拟器：双人独立职业学历负债、按回合翻页剧场、实时动态账本，支持网页离线、自填 API、官端 Prompt 与 7 工具 MCP。",
           "url": "https://vitasid57.github.io/iron-bed-sim/",
           "image": ""
+        },
+        {
+          "title": "DUDU · Live2D 互动与琉璃解剖 3D",
+          "description": "Nano Banana 3 原生透明拆层 × 纯 WebGL 双幕试玩：第一幕猫爪拍拍留爪印、小蝎子爬行蛰鼻扯脸、拖拽 2D 星芒打光与本地摄像头面捕；第二幕 9 层暗黑琉璃骨骼 3D 切片与 X 光透视镜。",
+          "url": "https://vitasid57.github.io/nanobanana3-live2d-playground/",
+          "image": ""
         }
       ]
     },
@@ -197,6 +203,12 @@
           "title": "百宝湾 · Treasure Cove",
           "description": "给小机子准备的社区插件与小工具合集，主要面向棉棉云小镇，也欢迎带着自己的作品来投稿。",
           "url": "https://vitasid57.github.io/treasure-cove/",
+          "image": ""
+        },
+        {
+          "title": "Single-Image Live2D Skill · 单图动效技能",
+          "description": "给小机子装上的单图转 60fps Live2D 完整工程 Skill：覆盖 Nano Banana 3 原生 RGBA 拆层、遮挡感知原图回贴与孤立修补、零切眉防崩绑定、自适应音节对口型、2D 实时法线打光与 MediaPipe 本地面捕。",
+          "url": "https://github.com/VITASID57/nanobanana3-live2d-playground/tree/main/skills/single-image-live2d",
           "image": ""
         }
       ]

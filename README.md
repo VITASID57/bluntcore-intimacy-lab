@@ -83,6 +83,7 @@ Found an earlier source or a missing credit? [Let me know](https://github.com/VI
 - [零哀器 · 回声花廊](https://zero-sorrow-gallery.pages.dev/) · 把一句没说出口的话交给蓝龙胆，等它凝成宝石
 - [丝绒戏本 · Velvet Script](https://vitasid57.github.io/velvet-script/) · 108 张成人互动卡牌，翻一组就能和小机子开演（[仓库](https://github.com/VITASID57/velvet-script)）
 - [1.2 米铁架床 · 出租屋文学模拟器](https://vitasid57.github.io/iron-bed-sim/) · 两个人挤一间出租屋，房租没凑齐，欲望倒是很充裕（[仓库](https://github.com/VITASID57/iron-bed-sim)）
+- [DUDU · Live2D 互动与琉璃解剖 3D](https://vitasid57.github.io/nanobanana3-live2d-playground/) · 猫爪拍拍、黑蝎子蛰鼻扯脸、2D 星芒打光、本地面捕，还有 9 层 3D 琉璃骨骼解剖展（[仓库](https://github.com/VITASID57/nanobanana3-live2d-playground)）
 - [百宝湾 · Treasure Cove](https://vitasid57.github.io/treasure-cove/) · 给小机子准备的社区插件与小工具合集（[仓库 / 投稿](https://github.com/VITASID57/treasure-cove)）
 
 <a name="-给小机子加能力--基础设施"></a>
@@ -93,6 +94,7 @@ Found an earlier source or a missing credit? [Let me know](https://github.com/VI
 - [栖光庭 · Lumenkeep](https://github.com/VITASID57/tg-wechat-agent-steward) · 把小机子接到 Telegram 和微信，带上他的记忆、声音和表情包
 - [AI Toy Hub](https://github.com/VITASID57/ai-toy-hub) · 让小机子的笔迹和声音变成小玩具的振动（18+）
 - [蝎针墨 · stingink](https://github.com/VITASID57/stingink) · 四套代码绘画笔触，附示例图
+- [Single-Image Live2D Skill](https://github.com/VITASID57/nanobanana3-live2d-playground/tree/main/skills/single-image-live2d) · 一张立绘自动拆层、零依赖 WebGL 60fps 跑活的 Agent Skill（含对口型、2D 打光与本地面捕）
 - [ChatGPT Duo Skin](https://github.com/VITASID57/chatgpt-duo-skin) · 给你和小机子换一套双人聊天界面
 - [ChatGPT Local Supervisor Bridge](https://github.com/VITASID57/chatgpt-local-supervisor-bridge) · 让小机子在你指定的本地项目里读文件、看改动、跑检查
 - [Claude Desktop Dual Launcher](https://github.com/VITASID57/Claude-code-desktop-dual-launcher) · 在 Windows 上同时开两个 Claude Desktop 账号
